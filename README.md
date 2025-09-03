@@ -3,36 +3,67 @@
 ![Laravel](https://img.shields.io/badge/Laravel-9.x-red?style=for-the-badge&logo=laravel)
 ![PHP](https://img.shields.io/badge/PHP-8.0+-blue?style=for-the-badge&logo=php)
 ![Node](https://img.shields.io/badge/Node.js-14+-green?style=for-the-badge&logo=node.js)
-![License](https://img.shields.io/badge/license-MIT-lightgrey?style=for-the-badge)
+![GraphQL](https://img.shields.io/badge/GraphQL-API-E10098?style=for-the-badge&logo=graphql&logoColor=white)
 
-A **Laravel 9** based web application for managing restaurants.  
-Includes **order handling, reservations, menu management, and user authentication**.  
-Frontend powered by **Tailwind CSS** + **Vite**.
+This project will develop a large **Restaurant Management System** with the use of the **Laravel PHP framework**. The system will automate restaurant operations via menu management, order processing, table reservation, and customer feedback. By using **Laravel's MVC structure**, the system will be easy to expand, secure, and simple to manage, ensuring smooth features for both the admin and the customers.
 
 ---
 
 ## ✨ Features
-- 🔐 User authentication (Laravel Breeze/Jetstream)
-- 📖 Manage menus (add, edit, delete items)
-- 🛒 Order & Reservation system
-- 📊 Admin dashboard for reports
-- 🎨 Responsive design with TailwindCSS
-- ⚡️ Vite + Hot Reload for frontend assets
+
+🔐 User authentication & role management
+
+📖 Menu and order management
+
+📅 Reservation system
+
+📊 Admin dashboard & reports
+
+🎨 Modern frontend with Tailwind + Vite
+
+🗄️ Database support with migrations
 
 ---
 
-## 📸 Screenshots
-| Home Page | Dashboard | Menu Management |
-|-----------|-----------|-----------------|
-| ![Home](screenshots/home.png) | ![Dashboard](screenshots/dashboard.png) | ![Menu](screenshots/menu.png) |
+## 📸 Website View
 
-*(Add your own screenshots in a `screenshots/` folder inside the repo and update the paths above.)*
+### 🔹 Home Page
+![Home Page](screenshots/home.png)
+
+### 🔹 Menu
+![Menu](screenshots/menu.png)
+
+### 🔹 Book Table
+![Book Table](screenshots/booktable.png)
+
+### 🔹 Admin Dashboard
+![Admin Dashboard](screenshots/admin.png)
+
+### 🔹 Order List
+![Order List](screenshots/orderlist.png)
+
 
 ---
 
-## ⚙️ Installation
+## 🛠️ Tech Stack
 
-### 1. Clone the Repository
-```bash
-git clone git@github.com:Sreyosee/RestaurantManagementProject.git
-cd RestaurantManagementProject
+
+💻 **Programming Languages:** PHP (Laravel), JavaScript
+
+🎨 **Frontend:** HTML5, CSS3 (Bootstrap), Tailwind CSS, Vite
+
+🖥️ **Backend Framework:** Laravel (PHP)
+
+🗄️ **Database:** MySQL (via XAMPP)
+
+🌐 **Web Server:** Apache
+
+🔄 **Version Control:** Git & GitHub
+
+🖥️ **Operating Systems:** Windows (development environments)
+
+🧰 **IDE / Tools:** VS Code, Composer, Node.js, NPM
+
+---
+
+## Thank you 
